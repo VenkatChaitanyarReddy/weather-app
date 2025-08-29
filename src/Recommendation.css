@@ -1,0 +1,17 @@
+/* src/components/Recommendation.css */
+.recommendation-container {
+    background-color: #fff; /* Set the background color to white */
+    padding: 20px; /* Add some padding to the container */
+    border-radius: 10px; /* Add a border radius to the container */
+    box-shadow: 0 0 10px rgb(244, 243, 243); /* Add a box shadow to the container */
+    max-width: 500px; /* Set a max width for the container */
+    margin: 20px auto; /* Center the container */
+}
+
+.recommendation-text {
+    color: #080707; /* Set the text color to white */
+}
+
+.recommendation-list {
+    color: #fff; /* Set the color of the recommendation list items to white */
+}

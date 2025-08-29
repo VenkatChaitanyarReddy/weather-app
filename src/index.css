@@ -1,0 +1,28 @@
+/* index.css */
+
+/* Reset some default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f4f8; /* Light background color */
+  color: #333; /* Dark text color */
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  color: #2c3e50; /* Darker color for headings */
+}
+
+a {
+  text-decoration: none;
+  color: #3498db; /* Link color */
+}
+
+a:hover {
+  text-decoration: underline;
+}
